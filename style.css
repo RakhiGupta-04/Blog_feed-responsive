@@ -1,0 +1,120 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.main{
+    width: 100%;
+    background-color: rgb(114, 171, 237);
+    border-radius: 0px;
+    padding: 20px;
+}
+.content{
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+button{
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    padding: 8px;
+    position: absolute;
+    bottom: 10px;
+}
+div{
+    color: white;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+.marketing{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/airplane1.jpg);
+    background-size: cover;
+}
+.coffee{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/coffee.jpg);
+    background-size: cover;
+}
+.fruit{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/pear.jpg);
+    background-size: cover;
+}
+.laptop{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/laptop.jpg);
+    background-size: cover;
+}
+.nature{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/nature2.jpeg);
+    background-size: cover;
+}
+.interior{
+    width: 100%;
+    height: 250px;
+    background-image: url(Images/interior.jpg);
+    background-size: cover;
+}
+@media (min-width:768px) {
+    .h{
+        text-align: center;
+    }
+    .marketing{
+        background-image: url(Images/airplane.png);
+        background-size: cover;
+    }
+    .sec-2{
+        display: flex;
+    }
+    .coffee{
+        width: 50%;
+        margin-right: 10px;
+    }
+    .fruit{
+        width: 50%;
+        margin-left: 10px;
+    }
+    .sec-4{
+        display: flex;
+    }
+    .nature{
+        width: 50%;
+        margin-right: 10px;
+    }
+    .interior{
+        width: 50%;
+        margin-left: 10px;
+    }
+}
+
+@media (min-width: 1024px){
+    .coffee{
+        background-image: url(Images/coffee2.jpg);
+        background-size: cover;
+    }
+    .fruit{
+        background-image: url(Images/pear2.jpg);
+        background-size: cover;
+    }
+}
+
+@media (min-width: 1280px){
+    .marketing{
+        background-image: url(Images/airplane2.png);
+        background-size: cover;
+    }
+}
